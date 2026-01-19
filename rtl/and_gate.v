@@ -8,6 +8,6 @@ module and_gate(
 
     // TODO: Implement 2-input AND gate
     // F should be HIGH when BOTH A AND B are HIGH
-    assign F = A&B;  // <-- Replace this line with correct logic
+    assign F = 1'b0;  // <-- Replace this line with correct logic
 
 endmodule
