@@ -21,4 +21,6 @@ jobs:
       run: iverilog -o sim.vvp -s and_gate_tb rtl/and_gate.v tb/and_gate_tb.v
 
     - name: Run Testbench
-      run: vvp sim.vvp
+      run: |
+        vvp sim.vvp | tee output.txt
+        grep -q "ALL TESTS PASSED" output.txt
